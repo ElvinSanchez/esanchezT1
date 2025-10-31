@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="esanchezT1.Views.Login"
+             Title="Login">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+
+            <Label 
+                Text="TALLER SEMANA 1"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center"
+                FontAttributes="Bold"
+                FontSize="20"
+                TextColor="Red">                
+            </Label>
+
+            <Label
+                Text="Formulario de Inscripción:"
+                FontAttributes="Bold"
+                FontSize="20"
+                TextColor="Blue">
+            </Label>
+
+            <Image
+                Source="uisrael.jpg"
+                WidthRequest="200">
+            </Image>
+
+            <Entry
+                x:Name="txtUsuario"
+                Placeholder="Usuario">                
+            </Entry>
+
+            <Entry
+                x:Name="txtClave"
+                Placeholder="Contraseña"
+                IsPassword="True">                
+            </Entry>
+
+            <Button
+                x:Name="btnIngresar"
+                Text="INGRESAR"
+                FontSize="20"
+                Clicked="btnIngresar_Clicked">                
+            </Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

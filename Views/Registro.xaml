@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="esanchezT1.Views.Registro"
+             Title="Registro">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="20"
+            Spacing="20">
+        
+            <Image
+                Source="uisrael.jpg"
+                WidthRequest="200">            
+            </Image>
+        
+            <Label
+                Text="Formulario de registro"
+                VerticalOptions="Center"
+                HorizontalOptions="Center"
+                FontSize="20"
+                FontAttributes="Bold"
+                TextColor="DarkBlue">            
+            </Label>
+        
+            <Label
+                Text="Complete la siguiente información para realizar su inscripción."
+                VerticalOptions="Center"
+                HorizontalOptions="Center"
+                FontSize="20"
+                FontAttributes="Bold"
+                TextColor="DarkBlue">            
+            </Label>
+        
+            <Label
+                Text="Datos Personales"
+                FontSize="20"
+                FontAttributes="Bold">
+            </Label>
+        
+            <Grid
+                RowSpacing="20">
+            
+                <!--FILAS-->
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+            
+                <!--COLUMNAS-->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+            
+                <Label
+                    Grid.Row="0" Grid.Column="0"
+                    Text="Identificación:"
+                    FontSize="20"
+                    FontAttributes="Bold">                
+                </Label>
+
+                <Picker
+                    Grid.Row="0" Grid.Column="1"
+                    x:Name="pkIdentificacion"
+                    Title="Seleccione Identificación"
+                    SelectedIndexChanged="pkIdentificacion_SelectedIndexChanged">
+                    <Picker.Items>
+                            <x:String>CEDULA</x:String>
+                            <x:String>PASAPORTE</x:String>
+                    </Picker.Items>
+                </Picker>
+            
+                <Entry
+                    Grid.Row="0" Grid.Column="2"
+                    x:Name="txtId"
+                    TextChanged="txtId_TextChanged"
+                    Placeholder="Ingrese la Identificacion">                
+                </Entry>
+            
+                <Label
+                    Grid.Row="1" Grid.Column="0"
+                    Text="Apellidos:"
+                    FontSize="20"
+                    FontAttributes="Bold">                
+                </Label>
+            
+                <Entry
+                    Grid.Row="1" Grid.Column="1"
+                    x:Name="txtApellido1"
+                    TextTransform="Uppercase"
+                    Placeholder="Paterno">                
+                </Entry>
+                
+                <Entry
+                    Grid.Row="1" Grid.Column="2"
+                    x:Name="txtApellido2"
+                    TextTransform="Uppercase"
+                    Placeholder="Materno">                
+                </Entry>
+            </Grid>
+        
+            <Grid
+                RowSpacing="20">
+            
+                <!--FILAS-->
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+            
+                <!--COLUMNAS-->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Label
+                    Grid.Row="0" Grid.Column="0"
+                    Text="Nombres completos:"
+                    FontSize="20"
+                    FontAttributes="Bold">
+                </Label>
+
+                <Entry
+                    Grid.Row="0" Grid.Column="1"
+                    x:Name="txtNombre"
+                    TextTransform="Uppercase">
+                </Entry>
+
+                <Label
+                    Grid.Row="1" Grid.Column="0"
+                    Text="Teléfono personal:"
+                    FontAttributes="Bold"
+                    FontSize="20">                
+                </Label>
+            
+                <Entry
+                    Grid.Row="1" Grid.Column="1"
+                    x:Name="txtTelefono"
+                    Keyboard="Telephone">                
+                </Entry>
+
+                <Label
+                    Grid.Row="2" Grid.Column="0"
+                    Text="Correo personal:"
+                    FontSize="20"
+                    FontAttributes="Bold">                    
+                </Label>
+
+                <Entry
+                    Grid.Row="2" Grid.Column="1"
+                    x:Name="txtCorreo"
+                    Keyboard="Email"
+                    TextTransform="Lowercase">                    
+                </Entry>
+
+                <Label
+                    Grid.Row="3" Grid.Column="0"
+                    Text="Confirmar correo:"
+                    FontAttributes="Bold"
+                    FontSize="20">                    
+                </Label>
+
+                <Entry
+                    Grid.Row="3" Grid.Column="1"
+                    x:Name="txtConfirmarCorreo"
+                    Keyboard="Email"
+                    TextTransform="Lowercase">                    
+                </Entry>
+                
+            </Grid>
+
+            <Picker
+                x:Name="pkCarrera"
+                Title="Carrera">
+                <Picker.Items>
+                    <x:String>ADMINISTRACION DE EMPRESAS</x:String>
+                    <x:String>CIENCIAS DE LA EDUCACION BASICA</x:String>
+                    <x:String>CIENCIAS DE LA EDUCACION INICIAL</x:String>
+                    <x:String>CONTABILIDAD Y AUDITORIA</x:String>
+                    <x:String>DISEÑO DIGITAL</x:String>
+                    <x:String>ELECTRONICA Y AUTOMATIZACION</x:String>
+                    <x:String>INFORMATICA</x:String>
+                    <x:String>MEDICINA</x:String>
+                    <x:String>PSICOLOGIA</x:String>
+                    <x:String>SISTEMAS DE INFORMACION</x:String>
+                    <x:String>TELECOMUNICACIONES</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Picker
+                x:Name="pkModalidad"
+                Title="Modalidad">
+                <Picker.Items>
+                    <x:String>Presencial</x:String>
+                    <x:String>Semi-Presencial</x:String>
+                    <x:String>Virtual</x:String>
+                    <x:String>Distancia</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Picker
+                x:Name="pkCampus"
+                Title="Campus">
+                <Picker.Items>
+                    <x:String>MATRIZ</x:String>
+                    <x:String>ESCUELA DE IDIOMAS</x:String>
+                    <x:String>ESCUELA DE POSGRADOS</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Button
+                x:Name="btnInscripcion"
+                Text="Enviar Inscripción"
+                FontSize="20"
+                Clicked="btnInscripcion_Clicked">                
+            </Button>
+
+            <Image
+                Source="informacion.png"
+                WidthRequest="350">
+            </Image>
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
